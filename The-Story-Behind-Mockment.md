@@ -68,5 +68,5 @@ The project is not only about building a payment gateway simulator. It is also a
 
 ## References
 
-- [[Mockment — GitHub Repository](https://github.com/arthurmousinho/mockment)](https://github.com/arthurmousinho/mockment)
-- [[The original introduction to Mockment — LinkedIn](https://lnkd.in/p/dbwjfcux)](https://lnkd.in/p/dbwjfcux)
+- [Mockment — GitHub Repository](https://github.com/arthurmousinho/mockment)
+- [The original introduction to Mockment — LinkedIn](https://lnkd.in/p/dbwjfcux)
